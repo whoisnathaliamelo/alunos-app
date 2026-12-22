@@ -36,8 +36,8 @@ Os dados são serializados em **JSON** e salvos localmente com **`shared_prefere
 ## Como rodar
 
 ```bash
-git clone https://github.com/whoisnathaliamelo/Faculdade.git
-cd Faculdade/alunos_app
+git clone https://github.com/whoisnathaliamelo/alunos-app.git
+cd alunos-app/alunos_app
 flutter pub get
 flutter run
 ```
